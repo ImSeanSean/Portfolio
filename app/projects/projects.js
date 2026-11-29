@@ -74,21 +74,6 @@ const projects = [
     ],
   },
   {
-    image: "5.png",
-    width: 1920,
-    height: 996,
-    title: "SubTask",
-    description: "A Laravel task-management website with nested subtasks, deadline reminders, detailed task views, and analytics.",
-    repositoryUrl: "https://github.com/ImSeanSean/SubTask",
-    skills: [["6.png", "Laravel"], ["5.png", "PHP"], ["mysql.png", "MySQL"]],
-    caseStudy: [
-      ["Problem", "Larger tasks need to be broken into smaller, trackable steps without losing their relationship to the main task."],
-      ["How it works", "Nested subtasks retain their parent relationship, with deadline reminders, detailed task views, and analytics around the work."],
-      ["My role", "Designed and developed the application across Laravel, PHP, and MySQL."],
-      ["Outcome", "Turned multi-level task tracking into a structured workflow that keeps detail connected to the larger task."],
-    ],
-  },
-  {
     image: "2.png",
     width: 1919,
     height: 983,
