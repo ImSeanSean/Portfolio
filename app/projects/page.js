@@ -205,7 +205,7 @@ export default function ProjectsPage() {
           <article className="project-direction-copy">
             <p className="eyebrow">Software Engineering</p>
             <h2>Full-stack systems</h2>
-            <p>Product-focused applications including Tulai, DarwinKPI, and the SDO Olongapo ICT Hub.</p>
+            <p>Web and mobile products including JobHuntr, Outis Seat Works, Tulai, DarwinKPI, and the SDO Olongapo ICT Hub.</p>
           </article>
         </div>
       </section>

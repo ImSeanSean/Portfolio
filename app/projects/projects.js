@@ -1,5 +1,34 @@
 const projects = [
   {
+    image: "jobhuntr-dashboard.png",
+    width: 1919,
+    height: 920,
+    title: "JobHuntr",
+    description: "A job-search platform for browsing shared opportunities and privately managing an application pipeline.",
+    skills: [["nextjs.svg", "Next.js"], ["typescript.png", "TypeScript"], [null, "PostgreSQL"], ["gemini.svg", "Google Gemini"]],
+    caseStudy: [
+      ["Problem", "Job seekers need a shared place to browse openings while keeping their application progress private."],
+      ["How it works", "Users can browse shared listings, track applications and notes in a private workspace, manage profile and resume information, and opt into Gemini-powered job matching."],
+      ["My role", "Built the full-stack application, including account access, PostgreSQL-backed job and tracking data, profile and resume tools, and the matching workflow."],
+      ["Outcome", "Connected opportunity discovery and private follow-up in one searchable dashboard."],
+    ],
+    accessNote: "Private sign-in is required; no public demo is available.",
+  },
+  {
+    image: "outis-seat-works.jpg",
+    width: 1425,
+    height: 891,
+    title: "Outis Seat Works",
+    description: "A van-seat catalog that helps customers compare product details, check vehicle fit, and contact the reseller.",
+    skills: [["nextjs.svg", "Next.js"], ["typescript.png", "TypeScript"], [null, "PostgreSQL"]],
+    caseStudy: [
+      ["Problem", "Shoppers need product details and vehicle-fit information before deciding which seats to ask about."],
+      ["How it works", "Visitors browse seat listings by vehicle, compare product details, then contact Outis to confirm current price, availability, fitment, and installation."],
+      ["My role", "Built the Next.js storefront and product-management workflows backed by PostgreSQL."],
+      ["Outcome", "Gave Outis a central catalog for presenting listings and coordinating customer inquiries."],
+    ],
+  },
+  {
     image: "4.png",
     width: 1920,
     height: 1080,
